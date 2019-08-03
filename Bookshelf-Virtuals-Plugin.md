@@ -1,5 +1,3 @@
-# Bookshelf Virtuals Plugin
-
 ## Introduction
 
 Sometimes you might want to compute additional values on your model based on other values. Maybe you want to generate a `fullName` property, based on a `firstName` and `lastName`, for example. The virtuals plugin helps you easily achieve this type of behavior.
