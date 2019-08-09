@@ -4,7 +4,11 @@ Sometimes you might want to compute additional values on your model based on oth
 
 ## How to use
 
-First load the plugin using `Bookshelf.plugin('virtuals')`. Now you are all set to define `virtuals` on your models.
+First install the package:
+
+    npm install bookshelf-virtuals-plugin
+
+Then load the plugin using `bookshelf.plugin('bookshelf-virtuals-plugin')`. Now you are all set to define `virtuals` on your models.
 
 ### Defining virtuals
 
